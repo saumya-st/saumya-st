@@ -88,7 +88,7 @@ Pull requests are welcome too. Keep them small and explain the why.
 
 ## 📄 License
 
-Each project has its own license. Check the repo for details. [license per repo]
+All three projects are released under the MIT License. See the LICENSE file in each repo.
 
 ## 📬 Let's Build Something
 
