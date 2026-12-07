@@ -42,6 +42,18 @@ And I add AI only where it earns its place.
 | **Defend** | A CLI that makes small changes to your code, runs your tests and asks which one fails. The real test run is the answer key, and spaced repetition tracks an "understanding coverage" score. | TypeScript · Node.js · Babel AST · Vitest | [Source](https://github.com/saumya-st/defend) |
 | **KisanSathi** | Team project: farmers book a virtual token at the mandi and watch the queue move live, in Hindi or English. I wrote the 64 backend tests and the CI. | MongoDB · Express · React · Node.js · Socket.IO | [Live](https://kisan-sathi-bay.vercel.app) · [Source](https://github.com/TanyaVaish-17/KisanSathi) |
 
+## 🔬 Research
+
+**Where speech pipelines lose words**: separating the errors of the voice-activity gate from the errors of the recogniser.
+
+Whisper pipelines put a voice activity detector (VAD) in front of the recogniser to skip silence. Word error rate then gives one number and can't say *who* made each mistake. I built an evaluation pipeline that assigns every error to its source at the word level: words the gate never passed, words the recogniser got wrong, and text invented inside noise.
+
+- On a distant microphone, about **1 in 5 words never reach the recogniser**, and the gate adds about **20 times** the errors it adds on a close mic.
+- Simulated rooms show it is **quiet speech and reverberation together** that cause the loss; neither alone explains it.
+- Hallucinated text in silence, the usual worry, turned out to be negligible.
+
+`Python` · `Whisper (faster-whisper)` · `Silero VAD` · `WebRTC VAD` · `pyroomacoustics` · `NumPy` · `SciPy` · `pandas` · `Matplotlib`
+
 ## 🧰 Tech Stack
 
 | Layer | Tools |
