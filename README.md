@@ -32,7 +32,7 @@ And I add AI only where it earns its place.
 - **Proof, not vibes.** Defend changes your code, runs your real tests, and grades whether you understand what breaks.
 - **Apps that survive bad Wi-Fi.** Jansewa queues reports offline and syncs them when you're back online.
 - **AI with a real job.** Gemini sets the priority of civic issues. Groq builds time-blocked study plans.
-- **Shipped, not just coded.** Two of my three projects are live. Click and try them.
+- **Tested, not just coded.** Every project below runs its tests in GitHub Actions on each change.
 
 ## 🚀 Projects
 
