@@ -29,18 +29,18 @@ And I add AI only where it earns its place.
 
 ## ✨ What you get when I build something
 
+- **Measured, not promised.** Wren delivered 2,000 of 2,000 webhooks with zero duplicates while the receiver failed 20% of requests.
 - **Proof, not vibes.** Defend changes your code, runs your real tests, and grades whether you understand what breaks.
-- **Apps that survive bad Wi-Fi.** Jansewa queues reports offline and syncs them when you're back online.
-- **AI with a real job.** Gemini sets the priority of civic issues. Groq builds time-blocked study plans.
+- **Team player.** On KisanSathi, a four-person project, I wrote the 64 backend tests and the CI that runs them on every change.
 - **Tested, not just coded.** Every project below runs its tests in GitHub Actions on each change.
 
 ## 🚀 Projects
 
 | Project | Why it's cool | Stack | Try it |
 | --- | --- | --- | --- |
+| **Wren** | Webhook delivery that doesn't lose events. Signed requests, 8 retries over about a day, and a log of every attempt you can replay. The queue is a Postgres table with `SKIP LOCKED`, chaos-tested at 426 events/s. | TypeScript · Hono · PostgreSQL · React · Docker | [Source](https://github.com/saumya-st/wren) |
 | **Defend** | A CLI that makes small changes to your code, runs your tests and asks which one fails. The real test run is the answer key, and spaced repetition tracks an "understanding coverage" score. | TypeScript · Node.js · Babel AST · Vitest | [Source](https://github.com/saumya-st/defend) |
-| **Jansewa** | Report civic issues even offline. Reports wait in IndexedDB and sync when you reconnect. Citizen, engineer and supervisor roles, Leaflet maps, and Gemini suggests the priority. | React · Firebase · Supabase · Gemini · Leaflet | [Source](https://github.com/saumya-st/JANSEWA-PROJECT) |
-| **AI Study Coach** | Groq plans your study time in blocks. Focus sessions are logged in SQLite, with streaks and CSV export. Modular code with pytest running in GitHub Actions. | Python · Streamlit · SQLite · Groq · pytest | [Live](https://stae-study.streamlit.app) · [Source](https://github.com/saumya-st/STUDY-ASSIS) |
+| **KisanSathi** | Team project: farmers book a virtual token at the mandi and watch the queue move live, in Hindi or English. I wrote the 64 backend tests and the CI. | MongoDB · Express · React · Node.js · Socket.IO | [Live](https://kisan-sathi-bay.vercel.app) · [Source](https://github.com/TanyaVaish-17/KisanSathi) |
 
 ## 🧰 Tech Stack
 
@@ -48,7 +48,7 @@ And I add AI only where it earns its place.
 | --- | --- |
 | **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Vite, Streamlit |
 | **Languages** | Python, Java, JavaScript, TypeScript, C, C++, SQL, Bash |
-| **Backend** | Node.js, Express.js, Server Actions, REST APIs, NextAuth (JWT) |
+| **Backend** | Node.js, Express.js, Hono, Socket.IO, Server Actions, REST APIs, NextAuth (JWT) |
 | **Data** | PostgreSQL, Prisma, MongoDB, Firestore, SQLite, Supabase, IndexedDB |
 | **AI & ML** | LangChain, LlamaIndex, RAG, LangGraph, CrewAI, MCP, scikit-learn, Pandas, OpenCV, Gemini API, Groq API |
 | **Cloud & tools** | AWS, Vercel, Streamlit Cloud, GitHub Actions, Docker, Git |
@@ -57,7 +57,13 @@ And I add AI only where it earns its place.
 
 Want to run one of my projects locally? Grab it here.
 
-**You'll need:** Git, plus Node.js 22.18 or newer for Defend, Node.js 20 or newer for Jansewa, or Python 3.11 or newer for AI Study Coach.
+**You'll need:** Git and Node.js 22.18 or newer (Node.js 20 is enough for KisanSathi).
+
+```bash
+# Wren
+git clone https://github.com/saumya-st/wren.git
+cd wren
+```
 
 ```bash
 # Defend
@@ -68,15 +74,9 @@ cd defend
 ```
 
 ```bash
-# Jansewa
-git clone https://github.com/saumya-st/JANSEWA-PROJECT.git
-cd JANSEWA-PROJECT
-```
-
-```bash
-# AI Study Coach
-git clone https://github.com/saumya-st/STUDY-ASSIS.git
-cd STUDY-ASSIS
+# KisanSathi
+git clone https://github.com/TanyaVaish-17/KisanSathi.git
+cd KisanSathi
 ```
 
 Then follow the install and run steps in that repo's README.
@@ -93,7 +93,7 @@ Pull requests are welcome too. Keep them small and explain the why.
 
 ## 📄 License
 
-All three projects are released under the MIT License. See the LICENSE file in each repo.
+Wren and Defend are released under the MIT License. See the LICENSE file in each repo.
 
 ## 📬 Let's Build Something
 
