@@ -29,20 +29,24 @@ And I add AI only where it earns its place.
 
 ## ✨ What you get when I build something
 
+- **Proof, not vibes.** Defend changes your code, runs your real tests, and grades whether you understand what breaks.
 - **Apps that survive bad Wi-Fi.** Jansewa queues reports offline and syncs them when you're back online.
 - **AI with a real job.** Gemini sets the priority of civic issues. Groq builds time-blocked study plans.
-- **Shipped, not just coded.** Two of my three projects are live. Click and try them.
+- **Tested, not just coded.** Every project below runs its tests in GitHub Actions on each change.
 
 ## 🚀 Projects
 
 | Project | Why it's cool | Stack | Try it |
 | --- | --- | --- | --- |
+| **Defend** | A CLI that makes small changes to your code, runs your tests and asks which one fails. The real test run is the answer key, and spaced repetition tracks an "understanding coverage" score. | TypeScript · Node.js · Babel AST · Vitest | [Source](https://github.com/saumya-st/defend) |
 | **Jansewa** | Report civic issues even offline. Reports wait in IndexedDB and sync when you reconnect. Citizen, engineer and supervisor roles, Leaflet maps, and Gemini suggests the priority. | React · Firebase · Supabase · Gemini · Leaflet | [Source](https://github.com/saumya-st/JANSEWA-PROJECT) |
 | **AI Study Coach** | Groq plans your study time in blocks. Focus sessions are logged in SQLite, with streaks and CSV export. Modular code with pytest running in GitHub Actions. | Python · Streamlit · SQLite · Groq · pytest | [Live](https://stae-study.streamlit.app) · [Source](https://github.com/saumya-st/STUDY-ASSIS) |
 
 ## 📸 Screenshots / Demo
 
+| Defend | Jansewa | AI Study Coach |
 | --- | --- | --- |
+| ![Defend demo](https://raw.githubusercontent.com/saumya-st/defend/main/docs/demo.svg) | ![Jansewa demo](assets/jansewa.png) | ![AI Study Coach demo](assets/study-coach.png) |
 
 ## 🧰 Tech Stack
 
@@ -59,8 +63,14 @@ And I add AI only where it earns its place.
 
 Want to run one of my projects locally? Grab it here.
 
+**You'll need:** Git, plus Node.js 22.18 or newer for Defend, Node.js 20 or newer for Jansewa, or Python 3.11 or newer for AI Study Coach.
 
 ```bash
+# Defend
+npm install -g @saumya-st/defend
+# or from source
+git clone https://github.com/saumya-st/defend.git
+cd defend
 ```
 
 ```bash
