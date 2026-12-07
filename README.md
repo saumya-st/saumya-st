@@ -42,12 +42,6 @@ And I add AI only where it earns its place.
 | **Jansewa** | Report civic issues even offline. Reports wait in IndexedDB and sync when you reconnect. Citizen, engineer and supervisor roles, Leaflet maps, and Gemini suggests the priority. | React · Firebase · Supabase · Gemini · Leaflet | [Source](https://github.com/saumya-st/JANSEWA-PROJECT) |
 | **AI Study Coach** | Groq plans your study time in blocks. Focus sessions are logged in SQLite, with streaks and CSV export. Modular code with pytest running in GitHub Actions. | Python · Streamlit · SQLite · Groq · pytest | [Live](https://stae-study.streamlit.app) · [Source](https://github.com/saumya-st/STUDY-ASSIS) |
 
-## 📸 Screenshots / Demo
-
-| Defend | Jansewa | AI Study Coach |
-| --- | --- | --- |
-| ![Defend demo](https://raw.githubusercontent.com/saumya-st/defend/main/docs/demo.svg) | ![Jansewa demo](assets/jansewa.png) | ![AI Study Coach demo](assets/study-coach.png) |
-
 ## 🧰 Tech Stack
 
 | Layer | Tools |
